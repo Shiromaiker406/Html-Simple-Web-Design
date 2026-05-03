@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonSmashHub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0f1c;
+      color: #e0e0e0;
+      display: flex;
+      height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 240px;
+      background: linear-gradient(180deg, #111, #1a1f2e);
+      padding: 20px;
+      border-right: 2px solid #00f7ff;
+      box-shadow: 0 0 15px #00f7ff;
+    }
+    .sidebar h2 {
+      text-align: center;
+      color: #00f7ff;
+      margin-bottom: 30px;
+      text-shadow: 0 0 10px #00f7ff;
+    }
+    .sidebar a {
+      display: block;
+      color: #e0e0e0;
+      text-decoration: none;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .sidebar a:hover {
+      background: #00f7ff;
+      color: #0a0f1c;
+      box-shadow: 0 0 10px #00f7ff;
+    }
+
+    /* Main content */
+    .main {
+      flex: 1;
+      padding: 20px;
+    }
+    .header {
+      background: #1a1f2e;
+      color: #00f7ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00f7ff;
+      box-shadow: 0 0 15px #00f7ff;
+    }
+
+    /* Cards */
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+  flex: 1;
+  max-width: 300px;   /* limit card width */
+  background: #111;
+  padding: 15px;      /* smaller padding */
+  border-radius: 10px;
+  box-shadow: 0 0 15px #00f7ff;
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.card img {
+  width: 150px;       /* smaller image width */
+  height: auto;       /* keep proportions */
+  border-radius: 10px;
+  box-shadow: 0 0 15px #00f7ff;
+  display: block;
+  margin: 0 auto;     /* center the image */
+}
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card h3 {
+      color: #00f7ff;
+      margin-bottom: 10px;
+    }
+
+    /* Glow animation */
+    @keyframes glow {
+      0% { box-shadow: 0 0 10px #00f7ff; }
+      50% { box-shadow: 0 0 20px #00f7ff; }
+      100% { box-shadow: 0 0 10px #00f7ff; }
+    }
+    .card {
+      animation: glow 2s infinite;
+    }
+
+    /* Responsive Media Queries */
+    /* Tablet screens */
+    @media (max-width: 1024px) {
+      .cards {
+        flex-direction: column;
+        align-items: center;
+      }
+      .card {
+        width: 90%;
+        margin: 10px auto;
+      }
+      .card img {
+        width: 80%;
+      }
+    }
+
+    /* Mobile phones */
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 180px;
+      }
+      .header h1 {
+        font-size: 22px;
+      }
+      .card {
+        width: 100%;
+      }
+      .card img {
+        width: 70%;
+      }
+    }
+
+    /* Small phones */
+    @media (max-width: 480px) {
+      .sidebar {
+        display: none;
+      }
+      .header h1 {
+        font-size: 18px;
+      }
+      .header h3 {
+        font-size: 14px;
+      }
+      .card {
+        width: 100%;
+        padding: 10px;
+      }
+      .card img {
+        width: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2> NeonSmashHub </h2>
+    <a href="#">Home</a>
+    <a href="#">Anime</a>
+    <a href="#">Manwha</a>
+    <a href="#">Movie</a>
+    <a href="#">Webtoon</a>
+    <a href="#">Logout</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="header">
+      <h1>Welcome to the NeonSmashHub</h1>
+      <h3>You can choose what you want</h3>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Anime</h3>
+        <a href="https://anigo.to/home?utm_source=comix" target="_blank">
+          <img src="https://img.freepik.com/premium-photo/unique-anime-logo-collection_1046319-126978.jpg" alt="Anime">
+        </a>
+      </div>
+      <div class="card">
+        <h3>Manwha</h3>
+        <a href="https://comix.to/browser?types=manga&genres=-87264,-87266,-87268,-87265&year_from=2025" target="_blank">
+          <img src="https://tse4.mm.bing.net/th/id/OIP._gRvzaG3QFEiGLqdTz_vuAHaHa?w=600&h=600&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Manwha">
+        </a>
+      </div>
+      <div class="card">
+        <h3>Movie</h3>
+        <a href="https://moontv.to/home?utm_source=comix" target="_blank">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.EKhQSg5Xji5b455116oUhwHaHa?w=826&h=826&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Movie">
+        </a>
+      </div>
+      <div class="card">
+        <h3>Webtoon</h3>
+        <a href="https://comix.to/browser?types=manhwa,manhua&genres=-87264,-87266,-87268,-87265&year_from=2025" target="_blank">
+          <img src="https://swebtoon-phinf.pstatic.net/20210702_52/1625181018755ixXb5_PNG/thumbnail.jpg" alt="Webtoon">
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
